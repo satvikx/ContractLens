@@ -1,0 +1,46 @@
+# =========================
+# FastAPI Stack
+# =========================
+fastapi
+uvicorn[standard]
+python-multipart
+
+# =========================
+# LangChain Ecosystem
+# =========================
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-chroma
+
+# =========================
+# OpenAI
+# =========================
+openai
+
+# =========================
+# ChromaDB
+# =========================
+chromadb
+
+# =========================
+# PDF Parsing
+# =========================
+pypdf
+pdfplumber
+
+# =========================
+# Utilities
+# =========================
+python-dotenv
+pydantic
+pydantic-settings
+tiktoken
+
+# =========================
+# Recommended Extras
+# =========================
+httpx
+numpy
+tenacity

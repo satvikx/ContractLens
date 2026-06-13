@@ -1,0 +1,23 @@
+/backend/services/.env
+.vscode
+Project.pdf
+/backend/chroma_db/*
+/backend/uploads/*
+/backend/tiktoken_cache/*
+
+frontend/node_modules
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.Python
+env/
+venv/
+.venv/
+build/
+dist/
+.mypy_cache/
+.pytest_cache/
+

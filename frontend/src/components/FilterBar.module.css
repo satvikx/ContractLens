@@ -1,0 +1,42 @@
+.bar {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 5px 12px;
+  font-size: 12px;
+  color: var(--text-muted);
+  transition: all 0.18s;
+}
+
+.btn:hover {
+  border-color: var(--border2);
+  color: var(--text);
+}
+
+.btn[data-active='true'] {
+  font-weight: 500;
+}
+
+.count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 9px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  background: var(--surface2);
+  color: var(--text-muted);
+  transition: all 0.18s;
+}
